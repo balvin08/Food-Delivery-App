@@ -1,0 +1,14 @@
+# Compiled files
+*.class
+/build/
+/target/
+
+# Eclipse
+.metadata/
+
+# Logs
+*.log
+
+# Credentials
+.env
+db.properties
